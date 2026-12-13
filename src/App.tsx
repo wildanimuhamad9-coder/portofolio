@@ -157,7 +157,7 @@ export default function App() {
       {/* ---------- LOADER ---------- */}
       <div className="loader">
         <p className="mono loader-top">portofolio — {new Date().getFullYear()}</p>
-        <h2 className="loader-name"><Split text={profile.name} /></h2>
+        <h2 className="loader-name"><span className="loader-welcome"><Split text="Welcome to my Portofolio" /></span><span className="loader-me"><Split text={profile.name} /></span></h2>
         <div className="loader-foot mono">
           <span>menyiapkan meja kerja…</span>
           <span className="loader-num">000</span>
