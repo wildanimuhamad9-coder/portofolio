@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6e7d3"/><stop offset="1" stop-color="#ecd2b2"/></linearGradient>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#bg)"/>
+  <circle cx="540" cy="900" r="430" fill="#c8814a" opacity=".22"/>
+  <circle cx="540" cy="900" r="330" fill="#c8814a" opacity=".25"/>
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#3b2314" text-anchor="middle">
+    <text x="540" y="200" font-size="40" letter-spacing="14">KEDAI KOPI SENJA</text>
+    <path d="M300 240 H780" stroke="#3b2314" stroke-width="3"/>
+    <text x="540" y="380" font-size="150" font-weight="900" letter-spacing="2">GRAND</text>
+    <text x="540" y="510" font-size="130" font-style="italic" fill="#b4532a">Opening</text>
+  </g>
+  <!-- cangkir kopi -->
+  <g transform="translate(540 980)">
+    <path d="M-60 -330 q40 -50 0 -100 q-40 -50 0 -100" fill="none" stroke="#8a5a3b" stroke-width="12" stroke-linecap="round" opacity=".6"/>
+    <path d="M40 -310 q40 -50 0 -100 q-40 -50 0 -100" fill="none" stroke="#8a5a3b" stroke-width="12" stroke-linecap="round" opacity=".6"/>
+    <ellipse cx="0" cy="240" rx="330" ry="50" fill="#3b2314" opacity=".18"/>
+    <path d="M-240 -220 H240 L200 180 Q190 240 130 240 H-130 Q-190 240 -200 180 Z" fill="#fffaf3" stroke="#3b2314" stroke-width="10" stroke-linejoin="round"/>
+    <path d="M230 -140 q140 0 120 120 q-20 110 -150 100" fill="none" stroke="#3b2314" stroke-width="10"/>
+    <ellipse cx="0" cy="-220" rx="240" ry="40" fill="#6b3b1f" stroke="#3b2314" stroke-width="10"/>
+    <path d="M-60 -225 q60 -30 120 0 q-60 30 -120 0z" fill="#e7c49b" opacity=".85"/>
+    <rect x="-170" y="-40" width="340" height="110" rx="20" fill="#b4532a"/>
+    <text x="0" y="30" text-anchor="middle" font-family="Georgia, serif" font-weight="900" font-size="58" fill="#fffaf3">SENJA</text>
+  </g>
+  <g font-family="'Segoe UI', Arial, sans-serif" text-anchor="middle">
+    <g transform="translate(830 1330) rotate(12)">
+      <circle r="140" fill="#b4532a"/>
+      <circle r="122" fill="none" stroke="#fffaf3" stroke-width="4" stroke-dasharray="10 8"/>
+      <text y="-20" font-size="40" font-weight="700" fill="#fffaf3">DISKON</text>
+      <text y="55" font-size="86" font-weight="900" fill="#fffaf3">50%</text>
+    </g>
+    <text x="540" y="1540" font-size="48" font-weight="700" fill="#3b2314">Semua menu kopi selama 3 hari pertama</text>
+    <rect x="190" y="1600" width="700" height="96" rx="48" fill="#3b2314"/>
+    <text x="540" y="1664" font-size="44" font-weight="800" fill="#f6e7d3" letter-spacing="3">27 – 29 DESEMBER 2026</text>
+    <text x="540" y="1790" font-size="36" fill="#3b2314" opacity=".8">Jl. Contoh No. 12 · @kedaikopisenja</text>
+  </g>
+</svg>

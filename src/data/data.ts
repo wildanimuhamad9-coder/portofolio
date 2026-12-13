@@ -48,15 +48,16 @@ export const about = {
   ],
   stats: [
     { value: '18', label: 'Tugas pertemuan' },
-    { value: '6', label: 'Proyek web' },
+    { value: '7', label: 'Proyek' },
     { value: '5', label: 'Semester' },
   ],
 }
 
-// Bagian "Tools & Skills". Ikon otomatis untuk HTML, CSS, JavaScript, TypeScript, React.
+// Bagian "Tools & Skills". Ikon otomatis untuk: Figma, Photoshop, Illustrator, Canva,
+// HTML, CSS, JavaScript, TypeScript, React, Tailwind.
 // Tool lain tampil dengan inisial.
-export const toolset = ['HTML', 'CSS', 'JavaScript', 'TypeScript', 'React', 'Three.js', 'GSAP', 'Git', 'VS Code']
-export const skills = ['Responsive Layout', 'Semantic HTML', 'DOM Manipulation', 'Form & Validasi Input', 'Frontend Development', 'Problem Solving']
+export const toolset = ['Figma', 'Photoshop', 'Illustrator', 'Canva', 'HTML', 'CSS', 'JavaScript', 'TypeScript', 'React', 'Tailwind']
+export const skills = ['UI Design', 'Responsive Layout', 'Frontend Development', 'Problem Solving', 'Version Control', 'Teamwork']
 
 // "Portfolio Showcase" — proyek.
 // Gambar opsional: taruh screenshot di public/works/ lalu isi image ('works/a.jpg'), image2 & image3 untuk HP kiri/kanan.
@@ -68,6 +69,14 @@ export const projects = [
     long: ['Website portofolio pribadi yang dibangun dengan React dan Vite sebagai project Pemrograman Web 1.', 'Bagian depannya berupa meja kerja 3D (Three.js), dengan animasi scroll dari GSAP dan Motion.'],
     features: ['Scene 3D interaktif di hero', 'Navigasi menu ke setiap section', 'Tampilan responsif desktop & mobile'],
     demo: '', repo: 'https://github.com/wildanimuhamad9-coder/portofolio', image: '', image2: '', image3: '', colors: ['#7c3aed', '#22d3ee'],
+  },
+  {
+    type: 'Desain Grafis', title: 'Desain Poster',
+    desc: 'Kumpulan poster format Instagram Story: pengumuman, seminar, dan promo.',
+    tags: ['Canva', 'Poster', 'Layout', 'Tipografi'],
+    long: ['Contoh desain poster ukuran Instagram Story (1080 × 1920) untuk berbagai kebutuhan.', 'Poster "Coming Soon" bergaya komik, poster seminar teknologi, dan poster grand opening kedai kopi.'],
+    features: ['Komposisi visual dan hierarki teks', 'Perpaduan warna sesuai tema', 'Format siap unggah ke media sosial'],
+    demo: 'works/poster-coming-soon.svg', repo: '', image: 'works/poster-coming-soon.svg', image2: 'works/poster-seminar.svg', image3: 'works/poster-kopi.svg', colors: ['#ffc21a', '#a855f7'],
   },
   {
     type: 'Website', title: 'Perpustakaan Digital',

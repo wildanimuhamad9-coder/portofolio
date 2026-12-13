@@ -399,3 +399,4 @@ body { background: radial-gradient(120% 80% at 30% 0%, #111113 0%, var(--bg) 60%
 .bt .hover-alien:hover { border-color: transparent; }
 .pg .hover-alien:hover .pg-pill { opacity: 0; }
 .pg button.hover-alien:hover { color: #fff; border-color: transparent; }
+.mi img { object-fit: contain; background: #0a0a0c; }
