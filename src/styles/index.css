@@ -76,8 +76,8 @@ ul { list-style: none; }
 .stage { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; }
 .canvas { position: absolute; inset: 0; }
 .hero-copy { position: absolute; inset: 0; pointer-events: none; display: flex; justify-content: space-between; align-items: center; padding: 0 var(--pad); }
-.hero-left h1 { display: flex; flex-direction: column; font-size: clamp(44px, 6.4vw, 118px); line-height: 0.86; letter-spacing: -0.045em; font-weight: 800; text-transform: uppercase; margin-top: 10px; }
-.hero-left h1 .serif { text-transform: none; letter-spacing: -0.01em; color: var(--accent); padding-left: 0.08em; }
+.hero-left h1 { display: flex; flex-direction: column; font-size: clamp(52px, 7.4vw, 132px); line-height: 0.92; letter-spacing: -0.01em; font-weight: 400; margin-top: 10px; }
+.hero-left h1 .serif { color: var(--fg, #fff); }
 .hero-right { text-align: right; max-width: 34vw; }
 .hero-right h2 { font-size: clamp(40px, 5.6vw, 96px); line-height: 0.95; margin: 10px 0 14px; }
 .hero-tools { color: var(--muted); font-size: 14px; }
@@ -301,7 +301,7 @@ ul { list-style: none; }
   .nav nav a { padding: 7px 11px; }
   .hero-copy { flex-direction: column; justify-content: space-between; align-items: stretch; padding: 96px var(--pad) 120px; }
   .hero-right { text-align: left; max-width: none; align-self: end; text-align: right; }
-  .hero-left h1 { font-size: 46px; }
+  .hero-left h1 { font-size: 54px; }
   .hero-right h2 { font-size: 40px; }
   .hero-tools { display: none; }
   .hero-right { margin-bottom: 0; }
