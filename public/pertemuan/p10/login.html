@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            display: grid;
+            place-items: center;
+            padding: clamp(16px, 5vw, 48px);
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            color: #24334a;
+            line-height: 1.6;
+            background: radial-gradient(circle at top left, #bfd6ff, transparent 42%),
+                        linear-gradient(135deg, #527fca, #9abaff);
+        }
+
+        main {
+            width: min(100%, 480px);
+            margin: auto;
+        }
+
+        form {
+            width: 100%;
+            background: rgba(255, 255, 255, 0.96);
+            box-shadow: 0 24px 60px rgba(25, 48, 91, 0.24);
+            border: 1px solid rgba(255, 255, 255, 0.75);
+            border-radius: 20px;
+            display: flex;
+            flex-direction: column;
+            padding: clamp(24px, 7vw, 44px);
+        }
+
+        h1 {
+            width: 100%;
+            color: #1e3357;
+            font-size: clamp(28px, 6vw, 36px);
+            line-height: 1.3;
+            margin-bottom: 28px;
+            text-align: center;
+        }
+
+        label {
+            width: 100%;
+            font-size: 15px;
+            font-weight: 600;
+            margin-bottom: 7px;
+        }
+
+        input[type="text"], input[type="password"] {
+            background-color: #f5f8ff;
+            width: 100%;
+            min-height: 48px;
+            padding: 12px 14px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            border: 1px solid #d4deef;
+            font: inherit;
+            font-size: 15px;
+            transition: border-color 160ms ease, box-shadow 160ms ease;
+        }
+
+        input[type="text"]:focus, input[type="password"]:focus {
+            outline: none;
+            border-color: #4e7fe0;
+            box-shadow: 0 0 0 4px rgba(78, 127, 224, 0.16);
+        }
+        
+
+        input[type="submit"] {
+            width: 100%;
+            min-height: 48px;
+            background: linear-gradient(135deg, #477fe0, #3565c4);
+            box-shadow: 0 8px 18px rgba(53, 101, 196, 0.24);
+            color: white;
+            padding: 12px 20px;
+            margin-top: 22px;
+            font-size: 16px;
+            font-weight: 700;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: transform 160ms ease, box-shadow 160ms ease;
+        }
+
+        input[type="submit"]:hover {
+            background: linear-gradient(135deg, #3d71d0, #2e59ad);
+            box-shadow: 0 10px 22px rgba(53, 101, 196, 0.32);
+            transform: translateY(-1px);
+            
+        }
+
+        label a {
+            color: #3565c4;
+            text-decoration: none;
+            margin-left: 5px;
+            font-size: 14px;
+            align-self: flex-start;
+        }
+
+        label a:hover {
+            text-decoration: underline;
+            color: #244b98;
+        }
+
+        .login-notice {
+            display: none;
+            align-items: center;
+            gap: 14px;
+            margin-top: 18px;
+            padding: 16px 20px;
+            border: 1px solid #a9dfc0;
+            border-radius: 14px;
+            background: #effbf4;
+            box-shadow: 0 12px 28px rgba(25, 85, 51, 0.14);
+            color: #17633a;
+            animation: notice-in 240ms ease-out;
+        }
+
+        .login-notice.is-visible {
+            display: flex;
+        }
+
+        .notice-icon {
+            display: grid;
+            place-items: center;
+            flex: 0 0 38px;
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            background: #d4f3df;
+            font-size: 22px;
+            font-weight: 700;
+        }
+
+        .notice-title {
+            font-weight: 700;
+        }
+
+        .notice-message {
+            font-size: 14px;
+        }
+
+        @keyframes notice-in {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .login-notice { animation: none; }
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 16px;
+            }
+
+            form {
+                border-radius: 16px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+ <main>
+
+    <form action="#" method="#">
+        <h1>Login</h1>
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username" required placeholder="Masukkan nama ">
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required placeholder="Masukkan password">
+        
+        <label for="forgot-password">Lupa Password?
+            <a href="#">Klik disini</a>
+        </label>
+        
+        <input type="submit" value="Login">
+    </form>
+    <div class="login-notice" id="login-notice" role="status" aria-live="polite">
+        <span class="notice-icon" aria-hidden="true">✓</span>
+        <div>
+            <div class="notice-title">Login berhasil!</div>
+            <div class="notice-message">Selamat datang kembali. Anda akan dialihkan...</div>
+        </div>
+    </div>
+ </main>
+ 
+ <script>
+    const form = document.querySelector('form');
+    form.addEventListener('submit', function(event) {
+        event.preventDefault(); 
+        const username = document.getElementById('username').value;
+        const password = document.getElementById('password').value;
+        if (username === 'jarfan' && password === '123') {
+            document.getElementById('login-notice').classList.add('is-visible');
+            form.querySelector('input[type="submit"]').disabled = true;
+            window.setTimeout(function() {
+                window.location.href = 'index.html';
+            }, 1800);
+        } else {
+            alert('Username atau password salah!');
+        }
+    });
+    </script>
+
+</body>
+</html>

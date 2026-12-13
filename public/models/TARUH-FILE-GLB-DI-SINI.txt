@@ -1,0 +1,7 @@
+Opsional: taruh model 3D karakter Anda di folder ini dengan nama
+
+  duduk.glb   (pose duduk di kursi, menghadap depan / sumbu +Z)
+
+Kalau file ada, model ini otomatis menggantikan foto Pixar di meja kerja
+dan kursi ikut muncul. Kalau tidak ada, website tetap memakai public/avatar.png.
+Atur rotasi di src/data.ts -> models.sitting.rotation bila model menghadap ke arah lain.

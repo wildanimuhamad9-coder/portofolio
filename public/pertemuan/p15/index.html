@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulasi Perhitungan Belanja</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <form id="formBelanja" novalidate>
+    <h1>SIMULASI PERHITUNGAN BELANJA</h1>
+
+    <div class="field">
+      <label for="nama">Nama Pembeli:</label>
+      <input type="text" id="nama">
+    </div>
+
+    <div class="field">
+      <label for="total">Total Belanja (Rp):</label>
+      <input type="number" id="total" min="0">
+    </div>
+
+    <button type="submit">Hitung Total</button>
+
+    <div id="hasil"></div>
+  </form>
+
+  <script src="script.js"></script>
+</body>
+</html>
