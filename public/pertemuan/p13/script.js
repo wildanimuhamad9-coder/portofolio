@@ -69,9 +69,9 @@ function hitungNilai(){
 
     //Menentukan kelulusan
     else if (nilai >=75){
-        hasil = nama + "dinyatakan Lulus";
+        hasil = nama + " dinyatakan Lulus ✅";
     } else {
-        hasil = nama + "dinyatakan Tidak Lulus";
+        hasil = nama + " dinyatakan Tidak Lulus";
     }
 
     //menampilkan hasil ke halaman web

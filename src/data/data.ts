@@ -60,7 +60,7 @@ export const toolset = ['Figma', 'Photoshop', 'Illustrator', 'Canva', 'HTML', 'C
 export const skills = ['UI Design', 'Responsive Layout', 'Frontend Development', 'Problem Solving', 'Version Control', 'Teamwork']
 
 // "Portfolio Showcase" — proyek.
-// Gambar opsional: taruh screenshot di public/works/ lalu isi image ('works/a.jpg'), image2 & image3 untuk HP kiri/kanan.
+// Gambar: taruh di public/works/. image = HP tengah, image2 & image3 = HP kiri/kanan, cover = gambar lebar di detail proyek.
 export const projects = [
   {
     type: 'Website', title: 'Portofolio Pribadi',
@@ -68,7 +68,7 @@ export const projects = [
     tags: ['React', 'TypeScript', 'Three.js', 'GSAP'],
     long: ['Website portofolio pribadi yang dibangun dengan React dan Vite sebagai project Pemrograman Web 1.', 'Bagian depannya berupa meja kerja 3D (Three.js), dengan animasi scroll dari GSAP dan Motion.'],
     features: ['Scene 3D interaktif di hero', 'Navigasi menu ke setiap section', 'Tampilan responsif desktop & mobile'],
-    demo: '', repo: 'https://github.com/wildanimuhamad9-coder/portofolio', image: '', image2: '', image3: '', colors: ['#7c3aed', '#22d3ee'],
+    demo: '', repo: 'https://github.com/wildanimuhamad9-coder/portofolio', image: 'works/porto-1.jpg', image2: 'works/porto-2.jpg', image3: 'works/porto-3.jpg', cover: 'works/porto-cover.jpg', colors: ['#7c3aed', '#22d3ee'],
   },
   {
     type: 'Desain Grafis', title: 'Desain Poster',
@@ -76,7 +76,7 @@ export const projects = [
     tags: ['Canva', 'Poster', 'Layout', 'Tipografi'],
     long: ['Contoh desain poster ukuran Instagram Story (1080 × 1920) untuk berbagai kebutuhan.', 'Poster "Coming Soon" bergaya komik, poster seminar teknologi, dan poster grand opening kedai kopi.'],
     features: ['Komposisi visual dan hierarki teks', 'Perpaduan warna sesuai tema', 'Format siap unggah ke media sosial'],
-    demo: 'works/poster-coming-soon.svg', repo: '', image: 'works/poster-coming-soon.svg', image2: 'works/poster-seminar.svg', image3: 'works/poster-kopi.svg', colors: ['#ffc21a', '#a855f7'],
+    demo: 'works/poster-coming-soon.svg', repo: '', image: 'works/poster-coming-soon.svg', image2: 'works/poster-seminar.svg', image3: 'works/poster-kopi.svg', cover: '', colors: ['#ffc21a', '#a855f7'],
   },
   {
     type: 'Website', title: 'Perpustakaan Digital',
@@ -84,7 +84,7 @@ export const projects = [
     tags: ['Semantic HTML', 'CSS'],
     long: ['Website informasi perpustakaan digital kampus yang disusun dengan elemen semantic HTML.', 'Dilengkapi galeri kegiatan, video, dan halaman profil serta katalog.'],
     features: ['Struktur semantic (header, nav, main, footer)', 'Galeri foto dan video', 'Halaman profil dan katalog'],
-    demo: 'pertemuan/p.10.html/index.html', repo: '', image: '', image2: '', image3: '', colors: ['#2563ff', '#a855f7'],
+    demo: 'pertemuan/p.10.html/index.html', repo: '', image: 'works/perpus-1.jpg', image2: 'works/perpus-2.jpg', image3: 'works/perpus-3.jpg', cover: 'works/perpus-cover.jpg', colors: ['#2563ff', '#a855f7'],
   },
   {
     type: 'Web App', title: 'Simulasi Belanja',
@@ -92,7 +92,7 @@ export const projects = [
     tags: ['HTML', 'CSS', 'JavaScript'],
     long: ['Aplikasi kecil untuk menghitung total bayar dari nama pembeli dan total belanja.', 'Diskon 10%, 15%, atau 20% diberikan otomatis sesuai besar belanja.'],
     features: ['Validasi input kosong & negatif', 'Diskon bertingkat dengan if-else', 'Format Rupiah otomatis'],
-    demo: 'pertemuan/p15/index.html', repo: '', image: '', image2: '', image3: '', colors: ['#22c55e', '#facc15'],
+    demo: 'pertemuan/p15/index.html', repo: '', image: 'works/belanja-1.jpg', image2: 'works/belanja-2.jpg', image3: 'works/belanja-3.jpg', cover: 'works/belanja-cover.jpg', colors: ['#22c55e', '#facc15'],
   },
   {
     type: 'Web App', title: 'Aplikasi Nilai Mahasiswa',
@@ -100,7 +100,7 @@ export const projects = [
     tags: ['HTML', 'CSS', 'JavaScript'],
     long: ['Form sederhana untuk memasukkan nama dan nilai mahasiswa.', 'JavaScript memeriksa rentang nilai lalu menampilkan status Lulus atau Tidak Lulus.'],
     features: ['Validasi nilai 0–100', 'Hasil langsung tampil di halaman', 'Tampilan kartu yang rapi'],
-    demo: 'pertemuan/p13/index.html', repo: '', image: '', image2: '', image3: '', colors: ['#f97316', '#ec4899'],
+    demo: 'pertemuan/p13/index.html', repo: '', image: 'works/nilai-1.jpg', image2: 'works/nilai-2.jpg', image3: 'works/nilai-3.jpg', cover: 'works/nilai-cover.jpg', colors: ['#f97316', '#ec4899'],
   },
   {
     type: 'Website', title: 'Pendaftaran Mahasiswa',
@@ -108,7 +108,7 @@ export const projects = [
     tags: ['HTML', 'Form'],
     long: ['Website pendaftaran mahasiswa yang memakai hampir semua jenis input form HTML.'],
     features: ['Berbagai jenis input form', 'Validasi bawaan dengan required', 'Navigasi antar halaman'],
-    demo: 'pertemuan/pert8.html/pendaftaran.html', repo: '', image: '', image2: '', image3: '', colors: ['#06b6d4', '#3b82f6'],
+    demo: 'pertemuan/pert8.html/pendaftaran.html', repo: '', image: 'works/daftar-1.jpg', image2: 'works/daftar-2.jpg', image3: 'works/daftar-3.jpg', cover: 'works/daftar-cover.jpg', colors: ['#06b6d4', '#3b82f6'],
   },
   {
     type: 'Mini Game', title: 'Button Menghindar',
@@ -116,7 +116,7 @@ export const projects = [
     tags: ['CSS', 'JavaScript', 'Event'],
     long: ['Latihan event JavaScript: tombol berpindah ke posisi acak saat kursor mendekat.'],
     features: ['Event mouse', 'Posisi acak dengan Math.random', 'Animasi transisi CSS'],
-    demo: 'pertemuan/p18/index.html', repo: '', image: '', image2: '', image3: '', colors: ['#ef4444', '#f59e0b'],
+    demo: 'pertemuan/p18/index.html', repo: '', image: 'works/tombol-1.jpg', image2: 'works/tombol-2.jpg', image3: 'works/tombol-3.jpg', cover: 'works/tombol-cover.jpg', colors: ['#ef4444', '#f59e0b'],
   },
 ]
 

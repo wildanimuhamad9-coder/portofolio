@@ -59,7 +59,7 @@ const Tags = ({ list }: { list: string[] }) =>
 function ProjectDetail({ p }: { p: Project }) {
   return (
     <>
-      <div className="cv mi">{p.image ? <img src={p.image} alt="" /> : '◧'}</div>
+      <div className="cv mi">{p.cover || p.image ? <img src={p.cover || p.image} alt="" /> : "◧"}</div>
       <div className="mt2">
         <small>{p.type}</small>
         <h3>{p.title}</h3>

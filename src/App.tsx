@@ -185,7 +185,7 @@ export default function App() {
               <p className="mono hero-fade">(halo, saya)</p>
               <h1>
                 <Split text={first} className="sans" />
-                <Split text={last || ' '} className="serif" />
+                <Split text={last || ' '} className="sans" />
               </h1>
               <p className="hero-desc hero-fade">{heroIntro.text}</p>
               <div className="hero-chips hero-fade">{heroIntro.chips.map((c) => (

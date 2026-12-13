@@ -565,3 +565,13 @@ form button { justify-self: start; margin-top: 12px; }
 
 /* sembunyikan kotak kosong */
 article:empty { display: none; }
+
+/* --- katalog buku --- */
+.buku-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 16px; margin-top: 16px; }
+.buku { background: #fff; border: 1px solid var(--garis); border-radius: 12px; padding: 12px; }
+.buku .sampul { aspect-ratio: 3 / 4; border-radius: 8px; display: grid; place-items: center; font-size: 28px; font-weight: 800; color: #fff; background: linear-gradient(135deg, var(--c1), var(--c2)); margin-bottom: 10px; }
+.buku h3 { margin: 0 0 4px; font-size: 15px; }
+.buku p { margin: 0 0 8px; font-size: 13px; color: var(--teks-redup); }
+.buku span { display: inline-block; font-size: 12px; font-weight: 600; padding: 3px 10px; border-radius: 99px; }
+.buku .ada { background: #dcfce7; color: #15803d; }
+.buku .pinjam { background: #fee2e2; color: #b91c1c; }
