@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pemrograman Web 1 - Tabel HTML</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Header Section -->
+    <div class="header">
+        <h1>Pemrograman Web 1</h1>
+        <p>Pertemuan ini akan membahas bagaimana membuat sebuah tabel pada html</p>
+    </div>
+
+    <!-- 1. Contoh Tabel Sederhana -->
+    <p>Berikut contoh tabel sederhana</p>
+    <table>
+        <thead>
+            <tr>
+                <th>No</th>
+                <th>Nama</th>
+                <th>Kota</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td class="text-center">1</td>
+                <td>ipin</td>
+                <td>Serang</td>
+            </tr>
+            <tr>
+                <td class="text-center">2</td>
+                <td>upin</td>
+                <td>cilegon</td>
+            </tr>
+            <tr>
+                <td class="text-center">3</td>
+                <td>mail</td>
+                <td>bandung</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <hr>
+
+    <!-- 2. Tabel lebih banyak kolom dan baris -->
+    <h2>2. Tabel lebih banyak kolom dan baris</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>NO</th>
+                <th>Nama</th>
+                <th>NIM</th>
+                <th>Prodi</th>
+                <th>Email</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td class="text-center">1</td>
+                <td>intan</td>
+                <td>122413</td>
+                <td>Sistem Informasi</td>
+                <td>intan@gmail.com</td>
+            </tr>
+            <tr>
+                <td class="text-center">2</td>
+                <td>dirga</td>
+                <td>122546</td>
+                <td>Sistem Informasi</td>
+                <td>dirga@gmail.com</td>
+            </tr>
+            <tr>
+                <td class="text-center">3</td>
+                <td>sisil</td>
+                <td>122365</td>
+                <td>Sistem Informasi</td>
+                <td>sisil@gmail.com</td>
+            </tr>
+            <tr>
+                <td class="text-center">4</td>
+                <td>toto</td>
+                <td>122685</td>
+                <td>Sistem Informasi</td>
+                <td>toto@gmail.com</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- 3. Tabel dengan caption -->
+    <h2>3. Tabel dengan caption</h2>
+    <p>Tabel dengan HTML di berikan atau keterangan pada atas tabel</p>
+    <table>
+        <caption>data mahasiswa prodi sistem informasi</caption>
+        <thead>
+            <tr>
+                <th>NO</th>
+                <th>Nama</th>
+                <th>NIM</th>
+                <th>Prodi</th>
+                <th>Email</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td class="text-center">1</td>
+                <td>zia</td>
+                <td>34532</td>
+                <td>Sistem Informasi</td>
+                <td>zia@gmail.com</td>
+            </tr>
+            <tr>
+                <td class="text-center">2</td>
+                <td>aya</td>
+                <td>34579</td>
+                <td>Sistem Informasi</td>
+                <td>aya@gmail.com</td>
+            </tr>
+            <tr>
+                <td class="text-center">3</td>
+                <td>asep</td>
+                <td>23455</td>
+                <td>Sistem Informasi</td>
+                <td>asep@gmail.com</td>
+            </tr>
+            <tr>
+                <td class="text-center">4</td>
+                <td>suci</td>
+                <td>23499</td>
+                <td>Sistem Informasi</td>
+                <td>suci@gmail.sucicom</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- 4. Tabel dengan colspan -->
+    <h2>4. Tabel dengan colspan</h2>
+    <p>Colspan digunakan untuk menggabungkan beberapa kolom yang horizontal</p>
+    <table>
+        <thead>
+            <tr>
+                <th>NO</th>
+                <th>Nama</th>
+                <th colspan="2" class="text-center">Kontak</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td></td>
+                <td></td>
+                <td>Email</td>
+                <td>Telpon</td>
+            </tr>
+            <tr>
+                <td class="text-center">1</td>
+                <td>cika</td>
+                <td>cikaa@gmail.com</td>
+                <td>08123</td>
+            </tr>
+            <tr>
+                <td class="text-center">2</td>
+                <td>doyok</td>
+                <td>doyoke@gmail.com</td>
+                <td>08267</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- 5. Tabel dengan rowspan -->
+    <h2>5. Tabel dengan rowspan</h2>
+    <p>Rowspan digunakan untuk menggabungkan beberapa baris yang vertikal</p>
+    <table>
+        <thead>
+            <tr>
+                <th>NO</th>
+                <th>Nama</th>
+                <th>Mata Kuliah</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td rowspan="3" class="text-center">1</td>
+                <td rowspan="3" class="text-center">ayu</td>
+                <td>Pemrograman Web 1</td>
+            </tr>
+            <tr>
+                <td>kewirausahaan</td>
+            </tr>
+            <tr>
+                <td>Manajemen</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- 6. Kombinasi Tabel -->
+    <h2>6. Kombinasi Tabel</h2>
+    <p>membaut tabel kombinasi:</p>
+    <table>
+        <thead>
+            <tr>
+                <th>Nama</th>
+                <th>Reguler</th>
+                <th>Kode Kelas</th>
+                <th>Nama MK</th>
+                <th colspan="2" class="text-center">Jadwal</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td rowspan="" class="text-center">M. Zharfan Naufal W</td>
+                <td rowspan="" class="text-center">B</td>
+                <td rowspan="6" class="text-center">05SISM003</td>
+                <td>Sistem Informasi</td>
+                <td>hari</td>
+                <td>jam</td>
+            </tr>
+            <tr>
+                <td class="text-center">2</td>
+                <td>senin</td>
+                <td>Sistem Informasi</td>
+            </tr>
+            <tr>
+                <td class="text-center">3</td>
+                <td>selasa</td>
+                <td>Sistem Informasi</td>
+            </tr>
+            <tr>
+                <td class="text-center">4</td>
+                <td>rabu</td>
+                <td>4124638</td>
+            </tr>
+            <tr>
+                <td class="text-center">4</td>
+                <td>kamis</td>
+                <td>2479473</td>
+            </tr>
+            <tr>
+                <td class="text-center">4</td>
+                <td>jumat</td>
+                <td>24764993</td>
+            </tr>
+        </tbody>
+    </table>
+
+</div>
+
+</body>
+</html>

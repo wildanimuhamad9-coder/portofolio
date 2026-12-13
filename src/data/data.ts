@@ -47,7 +47,7 @@ export const about = {
     'Saya belajar pengembangan web mulai dari struktur HTML, tata letak dengan CSS, sampai logika interaktif dengan JavaScript. Website portofolio ini saya bangun dengan React, Three.js, dan GSAP sebagai project mata kuliah Pemrograman Web 1.',
   ],
   stats: [
-    { value: '13', label: 'Tugas pertemuan' },
+    { value: '18', label: 'Tugas pertemuan' },
     { value: '6', label: 'Proyek web' },
     { value: '5', label: 'Semester' },
   ],
@@ -71,11 +71,11 @@ export const projects = [
   },
   {
     type: 'Website', title: 'Perpustakaan Digital',
-    desc: 'Website perpustakaan kampus dengan semantic HTML, CSS, dan halaman login.',
+    desc: 'Website perpustakaan kampus dengan semantic HTML, galeri foto, dan video.',
     tags: ['Semantic HTML', 'CSS'],
-    long: ['Website informasi perpustakaan digital kampus yang disusun dengan elemen semantic HTML.', 'Dilengkapi galeri kegiatan, video, dan halaman login.'],
-    features: ['Struktur semantic (header, nav, main, footer)', 'Galeri foto dan video', 'Halaman login'],
-    demo: 'pertemuan/p10/index.html', repo: '', image: '', image2: '', image3: '', colors: ['#2563ff', '#a855f7'],
+    long: ['Website informasi perpustakaan digital kampus yang disusun dengan elemen semantic HTML.', 'Dilengkapi galeri kegiatan, video, dan halaman profil serta katalog.'],
+    features: ['Struktur semantic (header, nav, main, footer)', 'Galeri foto dan video', 'Halaman profil dan katalog'],
+    demo: 'pertemuan/p.10.html/index.html', repo: '', image: '', image2: '', image3: '', colors: ['#2563ff', '#a855f7'],
   },
   {
     type: 'Web App', title: 'Simulasi Belanja',
@@ -99,7 +99,7 @@ export const projects = [
     tags: ['HTML', 'Form'],
     long: ['Website pendaftaran mahasiswa yang memakai hampir semua jenis input form HTML.'],
     features: ['Berbagai jenis input form', 'Validasi bawaan dengan required', 'Navigasi antar halaman'],
-    demo: 'pertemuan/p8/pertemuan8.html', repo: '', image: '', image2: '', image3: '', colors: ['#06b6d4', '#3b82f6'],
+    demo: 'pertemuan/pert8.html/pendaftaran.html', repo: '', image: '', image2: '', image3: '', colors: ['#06b6d4', '#3b82f6'],
   },
   {
     type: 'Mini Game', title: 'Button Menghindar',
@@ -130,20 +130,25 @@ export const journey = [
   { year: '2024', text: 'Masuk Program Studi Sistem Informasi, Universitas Pamulang.' },
 ]
 
-// Tugas tiap pertemuan. File aslinya ada di public/pertemuan/.
+// Tugas tiap pertemuan. File aslinya ada di public/pertemuan/ (disalin dari folder "web 1").
 export const pertemuan = [
-  { no: 2, title: 'Perkembangan Teknologi', desc: 'Artikel tentang teknologi di era digital dengan heading dan paragraf.', tags: ['HTML'], url: 'pertemuan/p2/pertemuan2.html' },
-  { no: 3, title: 'Portal Mahasiswa', desc: 'Halaman portal mahasiswa Sistem Informasi: profil, form dan tabel data akademik.', tags: ['HTML', 'Form', 'Tabel'], url: 'pertemuan/p3/pertemuan3.html' },
-  { no: 4, title: 'Informasi Akademik', desc: 'Website informasi akademik dengan navigasi dan daftar mata kuliah.', tags: ['HTML', 'List'], url: 'pertemuan/p4/pertemuan4.html' },
-  { no: 5, title: 'Link pada HTML', desc: 'Latihan hyperlink: link antar halaman, anchor, file dan mailto.', tags: ['HTML', 'Link'], url: 'pertemuan/p5/pertemuan5.html' },
-  { no: 6, title: 'Foto dan Video', desc: 'Menampilkan gambar dengan berbagai ukuran dan memutar video di halaman web.', tags: ['HTML', 'Media'], url: 'pertemuan/p6/pertemuan6.html' },
-  { no: 7, title: 'Tabel HTML', desc: 'Berbagai bentuk tabel: banyak kolom, caption, dan penggabungan sel.', tags: ['HTML', 'Tabel'], url: 'pertemuan/p7/pertemuan7.html' },
-  { no: 8, title: 'Pendaftaran Mahasiswa', desc: 'Website pendaftaran dengan form input lengkap yang disusun dalam tabel.', tags: ['HTML', 'Form'], url: 'pertemuan/p8/pertemuan8.html' },
-  { no: 9, title: 'Profil Mahasiswa', desc: 'Halaman profil pribadi dengan foto, biodata dan navigasi.', tags: ['HTML'], url: 'pertemuan/p9/pertemuan9.html' },
-  { no: 10, title: 'Perpustakaan Digital', desc: 'Website perpustakaan memakai semantic HTML dan CSS, lengkap dengan halaman login.', tags: ['Semantic HTML', 'CSS'], url: 'pertemuan/p10/index.html' },
-  { no: 12, title: 'Belajar JavaScript', desc: 'Dasar JavaScript: membaca input dan merespons klik tombol.', tags: ['JavaScript', 'DOM'], url: 'pertemuan/p12/belajarr.html' },
+  { no: 1, title: 'Halaman HTML Pertama', desc: 'Struktur dasar dokumen HTML: heading dan paragraf.', tags: ['HTML'], url: 'pertemuan/pert1/pert1.html' },
+  { no: 2, title: 'Perkembangan Teknologi', desc: 'Artikel tentang teknologi di era digital dengan heading, paragraf, dan format teks.', tags: ['HTML'], url: 'pertemuan/pert2/pert2.html' },
+  { no: 3, title: 'Portal Mahasiswa', desc: 'Portal mahasiswa Sistem Informasi: profil, tabel data akademik, dan form kontak.', tags: ['HTML', 'Form', 'Tabel'], url: 'pertemuan/pert3/pert3.html' },
+  { no: 4, title: 'Informasi Akademik', desc: 'Website informasi akademik dengan navigasi, list bersarang, dan description list.', tags: ['HTML', 'List'], url: 'pertemuan/pert4/Pert4.html' },
+  { no: 5, title: 'Link pada HTML', desc: 'Latihan hyperlink: anchor, link antar halaman, download file, dan mailto.', tags: ['HTML', 'Link'], url: 'pertemuan/pert5/pert5.html' },
+  { no: 6, title: 'Foto dan Video', desc: 'Menampilkan gambar dengan berbagai ukuran, video, dan embed YouTube.', tags: ['HTML', 'Media'], url: 'pertemuan/pert6/pert6.html' },
+  { no: 7, title: 'Tabel HTML', desc: 'Berbagai bentuk tabel: banyak kolom, caption, colspan, dan rowspan.', tags: ['HTML', 'Tabel'], url: 'pertemuan/pert7/pert7.html' },
+  { no: 8, title: 'Pendaftaran Mahasiswa', desc: 'Website pendaftaran dengan form input lengkap dan halaman profil.', tags: ['HTML', 'Form', 'CSS'], url: 'pertemuan/pert8.html/index.html' },
+  { no: 9, title: 'Profil Mahasiswa', desc: 'Halaman profil pribadi dengan avatar, biodata, hobi, dan keahlian.', tags: ['HTML', 'CSS'], url: 'pertemuan/pert9/pert9.html' },
+  { no: 10, title: 'Perpustakaan Digital', desc: 'Website perpustakaan memakai semantic HTML: figure, video, dan beberapa halaman.', tags: ['Semantic HTML', 'CSS'], url: 'pertemuan/p.10.html/index.html' },
+  { no: 11, title: 'E-commerce Shopkita', desc: 'Toko online sederhana dengan banner, kartu produk, dan grid responsif.', tags: ['HTML', 'CSS', 'Grid'], url: 'pertemuan/pert11/pert11.html' },
+  { no: 12, title: 'Belajar JavaScript', desc: 'Dasar JavaScript: membaca input dan merespons klik tombol.', tags: ['JavaScript', 'DOM'], url: 'pertemuan/p12/test.html' },
   { no: 13, title: 'Aplikasi Nilai Mahasiswa', desc: 'Menentukan kelulusan dari nilai dengan percabangan if-else.', tags: ['JavaScript', 'Form'], url: 'pertemuan/p13/index.html' },
-  { no: 15, title: 'Simulasi Belanja', desc: 'Kalkulator total belanja dari form input, dihitung dengan JavaScript.', tags: ['HTML', 'CSS', 'JavaScript'], url: 'pertemuan/p15/index.html' },
+  { no: 14, title: 'Function, Object & Method', desc: 'Latihan function, object, dan method JavaScript (hasil di console).', tags: ['JavaScript'], url: 'pertemuan/p14/index.html' },
+  { no: 15, title: 'Simulasi Belanja', desc: 'Kalkulator total belanja dengan diskon bertingkat.', tags: ['HTML', 'CSS', 'JavaScript'], url: 'pertemuan/p15/index.html' },
+  { no: 16, title: 'Perulangan JavaScript', desc: 'for, while, do while, for..of, dan for..in (hasil di console).', tags: ['JavaScript'], url: 'pertemuan/p16/index.html' },
+  { no: 17, title: 'DOM Selection', desc: 'Memilih dan mengubah elemen dengan getElementById, tag name, class, dan querySelector.', tags: ['JavaScript', 'DOM'], url: 'pertemuan/p17/index.html' },
   { no: 18, title: 'Button Menghindar', desc: 'Tombol iseng yang kabur ke posisi acak setiap kali kursor mendekat.', tags: ['CSS', 'JavaScript', 'Event'], url: 'pertemuan/p18/index.html' },
 ]
 

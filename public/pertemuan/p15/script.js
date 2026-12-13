@@ -1,40 +1,53 @@
-const form = document.getElementById("formBelanja");
-const hasil = document.getElementById("hasil");
+function hitungTotal() {
 
-function rupiah(angka) {
-  return "Rp " + angka.toLocaleString("id-ID");
+    // Mengambil data dari input
+    let nama = document.getElementById("nama").value;
+    let belanja = document.getElementById("belanja").value;
+
+    // Validasi input
+    if (nama.trim() == "" || belanja == "") {
+        alert("Nama pembeli dan total belanja harus diisi!");
+        return;
+    }
+
+    // Mengubah total belanja menjadi angka
+    belanja = Number(belanja);
+
+    if (belanja < 0) {
+        alert("Total belanja tidak boleh negatif!");
+        return;
+    }
+
+    let diskon = 0;
+
+    // Percabangan untuk menentukan diskon
+    if (belanja >= 500000) {
+        diskon = 20;
+    }
+    else if (belanja >= 300000) {
+        diskon = 15;
+    }
+    else if (belanja >= 100000) {
+        diskon = 10;
+    }
+    else {
+        diskon = 0;
+    }
+
+    // Menghitung potongan dan total bayar
+    let potongan = belanja * diskon / 100;
+    let totalBayar = belanja - potongan;
+
+    // Format angka menjadi Rupiah
+    let formatRupiah = angka =>
+        angka.toLocaleString("id-ID");
+
+    // Menampilkan hasil perhitungan
+    document.getElementById("hasil").innerHTML = `
+        Nama Pembeli: ${nama}<br>
+        Total Belanja: Rp ${formatRupiah(belanja)}<br>
+        Diskon: ${diskon}%<br>
+        Potongan: Rp ${formatRupiah(potongan)}<br>
+        Total Bayar: Rp ${formatRupiah(totalBayar)}
+    `;
 }
-
-function hitungDiskon(total) {
-  if (total >= 1000000) return 20;
-  if (total >= 500000) return 10;
-  if (total >= 250000) return 5;
-  return 0;
-}
-
-form.addEventListener("submit", function (e) {
-  e.preventDefault();
-
-  const nama = document.getElementById("nama").value.trim();
-  const total = parseFloat(document.getElementById("total").value);
-
-  if (nama === "" || isNaN(total) || total < 0) {
-    hasil.innerHTML = '<p class="error">Isi nama dan total belanja dengan benar.</p>';
-    return;
-  }
-
-  const diskon = hitungDiskon(total);
-  const potongan = total * diskon / 100;
-  const totalBayar = total - potongan;
-
-  hasil.innerHTML = `
-    <div class="kartu">
-      <h2>Hasil Perhitungan</h2>
-      <div class="baris"><span>Nama Pembeli</span><strong>${nama}</strong></div>
-      <div class="baris"><span>Total Belanja</span><strong>${rupiah(total)}</strong></div>
-      <div class="baris"><span>Diskon</span><span class="badge">${diskon}%</span></div>
-      <div class="baris"><span>Potongan</span><strong>- ${rupiah(potongan)}</strong></div>
-      <div class="total-bayar"><span>Total Bayar</span><strong>${rupiah(totalBayar)}</strong></div>
-    </div>
-  `;
-});

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pertemuan 8</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>website pendaftaran mahsiswa</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Beranda</a></li>
+             <li><a href="profile.html">Profil</a></li>
+              <li><a href="pendaftaran.html">Pendaftaran</a></li>
+        </ul>
+    </nav>
+    <main>
+    <section>
+        <form>
+        <h1>from pendaftaran</h1>
+        <!--type text-->
+        <label>nama :</label>
+        <input type="text" name="nama"
+        placeholder="masukan nama" required/><br />
+         <!--email-->
+        <label>email :</label>
+        <input type="email" name="email"
+        placeholder="masukan email" required/><br />
+         <!--password-->
+        <label>password :</label>
+        <input type="password" name="pass"
+        placeholder="masukan password" required/><br />
+         <!--date-->
+        <label>tanggal lahir :</label>
+        <input type="date" name="tanggal_lahir"
+        required/><br />
+         <!--upload-->
+        <label>upload :</label>
+        <input type="file" name="file" /><br> 
+        <!--radio button-->
+        <label>gender :</label>
+         <div class="pilihan">
+            <label><input type="radio" name="jk" value="perempuan" /> perempuan</label>
+            <label><input type="radio" name="jk" value="lakilaki" /> laki-laki</label>
+        </div>
+        
+        <!--select/dropdown-->
+        <label>hobi:</label>
+        <select name="hobi">
+            <option value="">---hobi---</option>
+             <option value="makan">makan</option>
+              <option value="tidur">tidur</option>
+               <option value="minum">minum</option>
+        </select><br>
+        <!--button-->
+        <div class="aksi">
+            <button type="submit">simpan</button>
+            <button type="reset">reset</button>
+        </div>
+        </form>
+        </section>
+        </main>
+    <footer>
+        <p>&copy; 2026 website pendaftaran. all right reserved.</p>
+    </footer>
+</body>
+</html>
