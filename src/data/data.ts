@@ -118,6 +118,22 @@ export const projects = [
     features: ['Event mouse', 'Posisi acak dengan Math.random', 'Animasi transisi CSS'],
     demo: 'pertemuan/p18/index.html', repo: '', image: 'works/tombol-1.jpg', image2: 'works/tombol-2.jpg', image3: 'works/tombol-3.jpg', cover: 'works/tombol-cover.jpg', colors: ['#ef4444', '#f59e0b'],
   },
+  {
+    type: 'Website', title: 'Praktikum jQuery',
+    desc: 'Mengubah judul, menyembunyikan elemen, efek hover, dan sapaan nama dengan jQuery.',
+    tags: ['HTML', 'CSS', 'jQuery'],
+    long: ['Latihan dasar jQuery: memilih elemen, mengubah teks, dan merespons event klik, mouse, dan input.'],
+    features: ['Ubah teks dengan .text()', 'hide() dan show()', 'Event mouseenter, mouseleave, dan blur'],
+    demo: 'pertemuan/p19/index.html', repo: '', image: 'works/jquery-1.jpg', image2: 'works/jquery-2.jpg', image3: 'works/jquery-3.jpg', cover: 'works/jquery-cover.jpg', colors: ['#f97316', '#7c3aed'],
+  },
+  {
+    type: 'Website', title: 'jQuery Logic',
+    desc: 'Cek kelulusan, perulangan each, dan cek status stok barang dengan jQuery.',
+    tags: ['HTML', 'CSS', 'jQuery'],
+    long: ['Latihan logika di jQuery: percabangan if else untuk nilai dan stok, serta perulangan .each() untuk mengolah banyak elemen sekaligus.'],
+    features: ['Validasi nilai 0–100', 'Perulangan .each()', 'Status stok Habis, Menipis, dan Tersedia'],
+    demo: 'pertemuan/p21/index.html', repo: '', image: 'works/logic-1.jpg', image2: 'works/logic-2.jpg', image3: 'works/logic-3.jpg', cover: 'works/logic-cover.jpg', colors: ['#22c55e', '#4f46e5'],
+  },
 ]
 
 // Sertifikat. Tambahkan di sini kalau sudah punya, contoh:
@@ -159,6 +175,8 @@ export const pertemuan = [
   { no: 16, title: 'Perulangan JavaScript', desc: 'for, while, do while, for..of, dan for..in (hasil di console).', tags: ['JavaScript'], url: 'pertemuan/p16/index.html' },
   { no: 17, title: 'DOM Selection', desc: 'Memilih dan mengubah elemen dengan getElementById, tag name, class, dan querySelector.', tags: ['JavaScript', 'DOM'], url: 'pertemuan/p17/index.html' },
   { no: 18, title: 'Button Menghindar', desc: 'Tombol iseng yang kabur ke posisi acak setiap kali kursor mendekat.', tags: ['CSS', 'JavaScript', 'Event'], url: 'pertemuan/p18/index.html' },
+  { no: 19, title: 'Praktikum jQuery', desc: 'Ubah judul, sembunyikan dan tampilkan elemen, efek hover, dan sapaan nama dengan jQuery.', tags: ['jQuery', 'Event'], url: 'pertemuan/p19/index.html' },
+  { no: 21, title: 'jQuery Logic', desc: 'IF ELSE untuk cek kelulusan dan stok, serta perulangan .each() di jQuery.', tags: ['jQuery', 'Logika'], url: 'pertemuan/p21/index.html' },
 ]
 
 export const tools = ['HTML', 'CSS', 'JavaScript', 'React', 'Three.js', 'GSAP']

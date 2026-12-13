@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praktikum jQuery Logic</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Library jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Praktikum jQuery Logic</h1>
+        <p>Pertemuan 21 &middot; Belajar IF ELSE dan EACH menggunakan jQuery</p>
+    </header>
+
+    <main class="container">
+        <!-- BAGIAN 1: IF ELSE -->
+        <section class="bagian">
+            <h2><span class="no">1</span> Cek Kelulusan Mahasiswa</h2>
+            <div class="baris-input">
+                <input type="number" id="nilai" placeholder="Masukkan nilai 0-100" min="0" max="100">
+                <button id="cekNilai">Cek Nilai</button>
+            </div>
+            <p id="hasilNilai"></p>
+        </section>
+
+        <!-- BAGIAN 2: EACH -->
+        <section class="bagian">
+            <h2><span class="no">2</span> Perulangan EACH</h2>
+            <div class="daftar">
+                <div class="kotak">Pemrograman Web</div>
+                <div class="kotak">Basis Data</div>
+                <div class="kotak">Sistem Informasi</div>
+                <div class="kotak">Analisis Sistem</div>
+            </div>
+            <button id="ubahWarna">Ubah Semua Warna</button>
+        </section>
+
+        <!-- BAGIAN 3: EACH + IF ELSE -->
+        <section class="bagian">
+            <h2><span class="no">3</span> Cek Stok Barang</h2>
+            <div class="daftar">
+                <div class="barang" data-stok="10">Laptop (Stok: 10)</div>
+                <div class="barang" data-stok="0">Mouse (Stok: 0)</div>
+                <div class="barang" data-stok="3">Keyboard (Stok: 3)</div>
+                <div class="barang" data-stok="7">Monitor (Stok: 7)</div>
+            </div>
+            <button id="cekStok">Cek Status Stok</button>
+            <p id="hasilStok"></p>
+        </section>
+    </main>
+
+    <footer>&copy; 2026 M. Zharfan Naufal W</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

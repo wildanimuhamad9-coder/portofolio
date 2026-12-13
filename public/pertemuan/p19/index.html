@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praktikum jQuery</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Library jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <header>
+        <h1 id="judul">Belajar jQuery</h1>
+        <p>Pertemuan 19 &middot; Praktikum jQuery</p>
+    </header>
+
+    <main class="container">
+        <!-- Bagian 1: ubah judul, sembunyikan & tampilkan -->
+        <section class="kartu">
+            <p id="deskripsi">Ini adalah contoh website sederhana.</p>
+            <div class="tombol">
+                <button id="ubah">Ubah Judul</button>
+                <button id="sembunyi" class="garis">Sembunyikan</button>
+                <button id="tampil" class="garis">Tampilkan</button>
+            </div>
+        </section>
+
+        <!-- Bagian 2: kotak berubah warna saat disentuh mouse -->
+        <section class="grid-kotak">
+            <div class="kotak">
+                <h3>Kotak 1</h3>
+                <p>Belajar HTML</p>
+            </div>
+            <div class="kotak">
+                <h3>Kotak 2</h3>
+                <p>Belajar CSS</p>
+            </div>
+            <div class="kotak">
+                <h3>Kotak 3</h3>
+                <p>Belajar JavaScript</p>
+            </div>
+        </section>
+
+        <!-- Bagian 3: sapaan dari input nama -->
+        <section class="kartu">
+            <label for="nama">Siapa nama kamu?</label>
+            <input type="text" id="nama" placeholder="Masukkan nama">
+            <p id="hasil"></p>
+        </section>
+    </main>
+
+    <footer>&copy; 2026 M. Zharfan Naufal W</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

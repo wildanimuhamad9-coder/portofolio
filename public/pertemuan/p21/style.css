@@ -1,0 +1,164 @@
+:root {
+    --utama: #4f46e5;
+    --ungu: #7c3aed;
+    --aksen: #06b6d4;
+    --teks: #1f2937;
+    --teks-redup: #6b7280;
+    --garis: #e5e7eb;
+    --latar: #f4f6fb;
+    --abu: #f1f3f8;
+    --hijau: #16a34a;
+    --merah: #dc2626;
+    --font: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: var(--font);
+    background: var(--latar);
+    color: var(--teks);
+}
+
+/* ---------- Header ---------- */
+header {
+    position: relative;
+    overflow: hidden;
+    padding: 44px 20px 40px;
+    text-align: center;
+    color: #fff;
+    background: linear-gradient(120deg, var(--utama), var(--ungu) 55%, var(--aksen));
+}
+header::after {
+    content: "";
+    position: absolute;
+    width: 320px; height: 320px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, .08);
+    top: -120px; left: -60px;
+}
+header h1 { position: relative; margin: 0 0 6px; font-size: clamp(26px, 6vw, 40px); }
+header p { position: relative; margin: 0; opacity: .9; }
+
+/* ---------- Konten ---------- */
+.container {
+    flex: 1;
+    width: min(800px, 100% - 32px);
+    margin: 32px auto;
+    display: grid;
+    gap: 20px;
+    align-content: start;
+}
+
+.bagian {
+    padding: 24px;
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(79, 70, 229, .10);
+}
+
+.bagian h2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 0 16px;
+    font-size: 20px;
+}
+
+.no {
+    display: grid;
+    place-items: center;
+    width: 32px; height: 32px;
+    flex: none;
+    font-size: 15px;
+    color: #fff;
+    border-radius: 10px;
+    background: linear-gradient(135deg, var(--utama), var(--ungu));
+}
+
+/* ---------- Input & tombol ---------- */
+.baris-input { display: flex; gap: 10px; }
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 11px 14px;
+    font: inherit;
+    border: 1.5px solid var(--garis);
+    border-radius: 12px;
+    outline: none;
+    transition: border-color .2s, box-shadow .2s;
+}
+input:focus { border-color: var(--utama); box-shadow: 0 0 0 4px rgba(79, 70, 229, .15); }
+
+button {
+    padding: 11px 22px;
+    font: inherit;
+    font-weight: 600;
+    color: #fff;
+    background: linear-gradient(135deg, var(--utama), var(--ungu));
+    border: 0;
+    border-radius: 999px;
+    cursor: pointer;
+    box-shadow: 0 8px 18px -8px rgba(79, 70, 229, .7);
+    transition: transform .2s, box-shadow .2s;
+}
+button:hover { transform: translateY(-2px); box-shadow: 0 12px 22px -8px rgba(79, 70, 229, .8); }
+button:active { transform: none; }
+
+/* ---------- Daftar kotak & barang ---------- */
+.daftar {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.kotak,
+.barang {
+    padding: 14px 16px;
+    font-weight: 500;
+    background: var(--abu);
+    border: 1px solid var(--garis);
+    border-radius: 12px;
+    transition: background-color .3s, border-color .3s;
+}
+
+/* Diberi class oleh jQuery */
+.kotak.kuning { background: #fef08a; border-color: #facc15; }
+.barang.habis { background: #fecdd3; border-color: #fb7185; }
+.barang.menipis { background: #fef08a; border-color: #facc15; }
+.barang.tersedia { background: #bbf7d0; border-color: #4ade80; }
+
+.status-stok {
+    display: inline-block;
+    margin-left: 6px;
+    padding: 2px 10px;
+    font-size: 13px;
+    font-weight: 700;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, .7);
+}
+
+/* ---------- Hasil ---------- */
+#hasilNilai,
+#hasilStok { min-height: 24px; margin: 14px 0 0; font-weight: 700; }
+.lulus { color: var(--hijau); }
+.gagal { color: var(--merah); }
+
+footer {
+    padding: 18px;
+    text-align: center;
+    color: var(--teks-redup);
+    font-size: 14px;
+}
+
+/* ---------- Responsif ---------- */
+@media (max-width: 600px) {
+    .baris-input { flex-direction: column; }
+    .daftar { grid-template-columns: 1fr; }
+}
